@@ -1,0 +1,501 @@
+customer_id,age,gender,purchase_amount,purchase_frequency,product_category,review
+1,56,Male,3008.6,19,Sports,Excellent service
+2,46,Female,3427.6,16,Sports,Poor delivery
+3,32,Male,3966.94,8,Electronics,Poor delivery
+4,25,Male,2542.37,1,Clothing,Very bad quality
+5,38,Male,525.91,16,Home,Poor delivery
+6,56,Male,2731.82,9,Electronics,Not satisfied
+7,36,Male,2975.52,13,Sports,Great product
+8,40,Male,3752.65,11,Clothing,Great product
+9,28,Male,2215.13,13,Sports,Great product
+10,28,Female,725.14,10,Home,Very bad quality
+11,41,Male,1490.5,4,Sports,Very bad quality
+12,53,Male,1879.1,6,Sports,Worth the money
+13,57,Female,3264.99,7,Home,Great product
+14,41,Female,2896.81,5,Clothing,Not satisfied
+15,20,Female,1844.87,11,Electronics,Poor delivery
+16,39,Male,4933.92,13,Clothing,Not satisfied
+17,19,Female,3068.3,19,Home,Poor delivery
+18,41,Male,1262.41,10,Sports,Great product
+19,47,Male,598.73,10,Clothing,Great product
+20,55,Male,849.01,11,Electronics,Great product
+21,19,Male,1305.19,7,Home,Very bad quality
+22,38,Female,887.34,18,Clothing,Poor delivery
+23,50,Female,1014.18,4,Electronics,Very bad quality
+24,29,Male,1496.97,2,Home,Very bad quality
+25,39,Male,949.53,14,Electronics,Excellent service
+26,42,Male,4494.15,13,Home,Not satisfied
+27,44,Female,493.15,12,Sports,Not satisfied
+28,59,Male,2670.11,7,Clothing,Worth the money
+29,45,Male,2110.94,2,Electronics,Very bad quality
+30,33,Female,4913.66,13,Home,Poor delivery
+31,32,Female,648.99,14,Electronics,Excellent service
+32,20,Male,2049.49,17,Electronics,Excellent service
+33,54,Female,4850.41,9,Clothing,Not satisfied
+34,24,Female,4340.98,17,Sports,Very bad quality
+35,38,Male,4103.65,8,Electronics,Worth the money
+36,26,Female,1363.72,2,Home,Very bad quality
+37,56,Male,937.35,13,Home,Great product
+38,35,Female,3376.35,3,Sports,Very bad quality
+39,21,Male,4653.94,16,Home,Great product
+40,42,Male,2828.14,6,Sports,Great product
+41,31,Male,2900.9,19,Home,Worth the money
+42,26,Female,1471.9,7,Clothing,Poor delivery
+43,43,Male,3870.52,10,Electronics,Not satisfied
+44,19,Female,1016.51,9,Clothing,Very bad quality
+45,37,Male,1686.03,2,Electronics,Great product
+46,45,Male,2184.64,15,Electronics,Very bad quality
+47,24,Female,2587.29,5,Electronics,Poor delivery
+48,25,Male,1287.81,4,Clothing,Not satisfied
+49,52,Male,662.7,4,Electronics,Poor delivery
+50,31,Female,3092.04,18,Clothing,Not satisfied
+51,34,Male,1514.29,4,Sports,Excellent service
+52,53,Male,2948.07,17,Home,Not satisfied
+53,57,Male,856.38,12,Home,Worth the money
+54,21,Male,2457.59,17,Electronics,Poor delivery
+55,19,Female,2709.69,10,Clothing,Great product
+56,23,Female,353.94,1,Home,Excellent service
+57,59,Male,1749.36,18,Clothing,Worth the money
+58,21,Female,758.63,18,Clothing,Very bad quality
+59,46,Male,410.54,14,Electronics,Poor delivery
+60,35,Female,4950.81,15,Home,Great product
+61,43,Male,1679.53,12,Electronics,Not satisfied
+62,51,Male,4068.38,4,Electronics,Great product
+63,27,Male,1347.74,3,Home,Very bad quality
+64,53,Male,3439.36,12,Home,Excellent service
+65,31,Male,3825.12,7,Sports,Excellent service
+66,48,Male,3018.63,11,Sports,Poor delivery
+67,32,Female,2410.72,1,Clothing,Excellent service
+68,25,Male,2118.02,6,Home,Poor delivery
+69,31,Female,1809.45,15,Sports,Poor delivery
+70,40,Male,4654.69,15,Clothing,Poor delivery
+71,57,Female,4170.04,19,Clothing,Not satisfied
+72,38,Female,4828.63,11,Clothing,Worth the money
+73,33,Female,709.06,2,Sports,Poor delivery
+74,35,Male,3681.25,14,Home,Poor delivery
+75,41,Male,4697.87,2,Electronics,Worth the money
+76,43,Female,988.04,4,Clothing,Great product
+77,42,Male,425.83,17,Sports,Poor delivery
+78,58,Female,3731.49,3,Sports,Not satisfied
+79,46,Male,2914.92,13,Electronics,Excellent service
+80,32,Female,4224.96,9,Electronics,Excellent service
+81,18,Female,784.88,7,Sports,Very bad quality
+82,42,Male,3996.81,15,Home,Very bad quality
+83,24,Female,1087.97,11,Electronics,Excellent service
+84,26,Male,901.91,2,Sports,Excellent service
+85,41,Female,904.9,15,Electronics,Not satisfied
+86,18,Female,4091.42,14,Home,Worth the money
+87,25,Male,3359.47,11,Clothing,Very bad quality
+88,41,Male,2663.02,3,Electronics,Worth the money
+89,28,Male,1858.27,17,Home,Not satisfied
+90,34,Female,4398.28,12,Sports,Excellent service
+91,25,Male,2022.98,15,Electronics,Poor delivery
+92,52,Female,4101.34,16,Electronics,Worth the money
+93,52,Female,2251.76,5,Sports,Excellent service
+94,50,Male,1947.03,6,Clothing,Excellent service
+95,22,Male,2367.13,19,Sports,Great product
+96,59,Female,1576.75,5,Electronics,Worth the money
+97,56,Female,3763.29,3,Sports,Poor delivery
+98,58,Male,2563.33,1,Home,Worth the money
+99,45,Male,1237.84,6,Sports,Excellent service
+100,24,Male,4507.92,15,Electronics,Poor delivery
+101,26,Male,1981.07,2,Sports,Not satisfied
+102,25,Male,2763.41,3,Clothing,Great product
+103,29,Female,4541.71,17,Sports,Excellent service
+104,51,Female,3158.77,12,Clothing,Very bad quality
+105,50,Female,672.8,18,Home,Very bad quality
+106,40,Female,4705.18,15,Clothing,Great product
+107,41,Male,3175.77,12,Sports,Not satisfied
+108,54,Male,1741.04,16,Electronics,Excellent service
+109,52,Male,782.43,8,Clothing,Worth the money
+110,57,Female,3990.72,14,Home,Great product
+111,39,Female,3138.36,17,Clothing,Not satisfied
+112,44,Male,2713.96,8,Clothing,Worth the money
+113,52,Male,4480.07,15,Clothing,Very bad quality
+114,18,Female,3964.13,14,Home,Very bad quality
+115,52,Female,843.21,18,Sports,Worth the money
+116,54,Male,1627.44,7,Clothing,Great product
+117,31,Male,1317.6,3,Clothing,Very bad quality
+118,20,Female,3745.34,12,Electronics,Excellent service
+119,18,Male,264.31,3,Home,Poor delivery
+120,22,Male,2892.46,14,Clothing,Worth the money
+121,43,Male,3836.05,15,Home,Worth the money
+122,31,Female,4396.15,14,Clothing,Very bad quality
+123,56,Female,1776.2,7,Sports,Great product
+124,44,Female,4124.16,17,Sports,Excellent service
+125,26,Female,642.1,12,Clothing,Great product
+126,32,Female,4247.62,4,Sports,Not satisfied
+127,32,Female,724.69,9,Clothing,Not satisfied
+128,43,Female,2046.71,6,Sports,Poor delivery
+129,59,Male,4006.75,16,Electronics,Very bad quality
+130,30,Male,834.6,2,Electronics,Very bad quality
+131,49,Male,1223.33,8,Electronics,Very bad quality
+132,56,Male,3639.04,11,Home,Poor delivery
+133,49,Male,3628.18,13,Home,Not satisfied
+134,21,Male,3241.62,17,Electronics,Great product
+135,47,Male,3500.35,8,Home,Poor delivery
+136,54,Female,2759.35,18,Sports,Poor delivery
+137,40,Female,1333.82,18,Clothing,Great product
+138,56,Male,1793.91,14,Clothing,Very bad quality
+139,32,Male,989.83,15,Clothing,Excellent service
+140,46,Female,4551.41,6,Electronics,Great product
+141,53,Male,2958.62,11,Home,Not satisfied
+142,30,Male,2064.17,13,Sports,Worth the money
+143,49,Female,2363.83,1,Sports,Worth the money
+144,24,Male,4741.69,6,Electronics,Poor delivery
+145,39,Female,851.42,9,Sports,Worth the money
+146,45,Male,2972.53,8,Sports,Excellent service
+147,19,Female,2578.85,11,Sports,Very bad quality
+148,59,Female,3096.13,19,Sports,Not satisfied
+149,23,Female,188.74,9,Home,Excellent service
+150,45,Male,4373.41,17,Sports,Not satisfied
+151,45,Female,4667.38,12,Clothing,Not satisfied
+152,37,Male,2869.15,14,Electronics,Very bad quality
+153,47,Male,3513.59,15,Home,Poor delivery
+154,28,Male,4620.25,16,Sports,Worth the money
+155,45,Male,3565.47,1,Home,Very bad quality
+156,42,Female,847.44,10,Sports,Excellent service
+157,56,Female,2923.81,8,Clothing,Poor delivery
+158,50,Male,3072.9,18,Electronics,Excellent service
+159,18,Male,2178.24,1,Sports,Poor delivery
+160,44,Female,3708.58,2,Sports,Excellent service
+161,30,Male,4678.4,1,Sports,Very bad quality
+162,58,Female,4635.29,1,Sports,Poor delivery
+163,20,Male,2309.11,9,Electronics,Poor delivery
+164,56,Male,654.87,13,Electronics,Not satisfied
+165,23,Female,4925.72,1,Clothing,Not satisfied
+166,25,Male,4210.6,13,Electronics,Great product
+167,44,Female,710.85,7,Sports,Excellent service
+168,26,Male,4612.13,2,Clothing,Not satisfied
+169,54,Male,4362.49,6,Clothing,Great product
+170,50,Male,2642.31,7,Clothing,Not satisfied
+171,59,Female,2997.25,14,Sports,Excellent service
+172,41,Male,2055.11,18,Home,Poor delivery
+173,32,Male,368.33,15,Sports,Worth the money
+174,49,Male,1742.47,2,Electronics,Excellent service
+175,49,Male,4033.98,10,Electronics,Very bad quality
+176,41,Female,122.7,12,Sports,Not satisfied
+177,58,Female,1734.15,17,Sports,Not satisfied
+178,29,Male,2051.03,8,Clothing,Poor delivery
+179,56,Female,2733.24,11,Sports,Very bad quality
+180,19,Male,4607.29,3,Clothing,Poor delivery
+181,20,Male,1797.1,6,Electronics,Very bad quality
+182,54,Male,1800.07,9,Clothing,Worth the money
+183,34,Female,3713.76,6,Sports,Not satisfied
+184,19,Female,2315.87,9,Electronics,Not satisfied
+185,19,Female,1200.56,7,Home,Worth the money
+186,45,Female,2316.95,9,Clothing,Great product
+187,40,Female,790.2,18,Electronics,Poor delivery
+188,54,Female,964.3,12,Clothing,Worth the money
+189,49,Female,2542.0,8,Electronics,Poor delivery
+190,50,Female,2152.73,8,Electronics,Excellent service
+191,18,Female,4582.74,18,Clothing,Not satisfied
+192,36,Male,1875.73,15,Home,Poor delivery
+193,19,Female,2944.88,7,Electronics,Very bad quality
+194,43,Female,3198.1,11,Electronics,Poor delivery
+195,49,Female,164.16,16,Electronics,Excellent service
+196,23,Female,3351.33,4,Home,Not satisfied
+197,49,Female,972.38,6,Home,Worth the money
+198,21,Female,4809.24,3,Sports,Excellent service
+199,28,Female,828.45,9,Clothing,Not satisfied
+200,34,Female,2131.66,10,Home,Poor delivery
+201,55,Female,518.21,14,Clothing,Great product
+202,41,Female,4984.68,11,Sports,Great product
+203,22,Female,2560.76,18,Clothing,Very bad quality
+204,51,Male,3017.39,12,Home,Not satisfied
+205,23,Male,428.67,12,Clothing,Great product
+206,39,Female,3774.81,13,Home,Worth the money
+207,28,Female,1128.54,13,Clothing,Not satisfied
+208,33,Male,4500.47,19,Home,Worth the money
+209,50,Female,1105.18,19,Home,Worth the money
+210,26,Male,1034.37,14,Clothing,Great product
+211,23,Male,279.09,4,Sports,Not satisfied
+212,33,Male,2413.13,13,Electronics,Poor delivery
+213,46,Male,2867.72,8,Sports,Excellent service
+214,20,Male,421.97,19,Clothing,Great product
+215,37,Female,3900.09,12,Sports,Great product
+216,53,Male,2321.12,18,Home,Poor delivery
+217,36,Female,2669.51,6,Electronics,Not satisfied
+218,43,Female,2259.74,18,Clothing,Not satisfied
+219,20,Male,2063.74,19,Clothing,Worth the money
+220,36,Male,2842.24,5,Clothing,Poor delivery
+221,37,Female,860.68,9,Electronics,Poor delivery
+222,49,Male,991.45,3,Home,Not satisfied
+223,24,Male,4322.75,10,Clothing,Worth the money
+224,58,Female,4735.97,19,Sports,Great product
+225,50,Female,1929.22,3,Clothing,Very bad quality
+226,57,Male,1426.65,15,Clothing,Excellent service
+227,56,Female,3255.6,1,Clothing,Great product
+228,35,Male,2102.8,7,Clothing,Not satisfied
+229,57,Male,224.39,12,Home,Excellent service
+230,18,Male,865.15,17,Sports,Very bad quality
+231,28,Female,3608.26,5,Home,Very bad quality
+232,45,Female,3328.73,4,Sports,Worth the money
+233,42,Female,232.77,12,Clothing,Excellent service
+234,40,Female,1187.66,18,Electronics,Worth the money
+235,48,Female,1232.27,17,Home,Great product
+236,47,Male,3392.27,19,Electronics,Poor delivery
+237,59,Male,196.58,9,Home,Poor delivery
+238,52,Male,610.13,4,Clothing,Poor delivery
+239,24,Male,4019.59,2,Home,Excellent service
+240,33,Female,974.87,4,Clothing,Poor delivery
+241,43,Male,3298.46,2,Home,Great product
+242,19,Female,1267.1,15,Clothing,Worth the money
+243,18,Male,587.26,2,Clothing,Excellent service
+244,29,Female,1291.54,4,Sports,Worth the money
+245,22,Female,3639.11,6,Clothing,Excellent service
+246,54,Male,4292.91,7,Sports,Worth the money
+247,49,Male,4168.08,10,Clothing,Very bad quality
+248,26,Male,2046.2,19,Electronics,Worth the money
+249,58,Male,3373.62,19,Clothing,Poor delivery
+250,52,Female,1104.42,12,Electronics,Very bad quality
+251,36,Male,1536.42,3,Electronics,Worth the money
+252,33,Male,4492.05,13,Clothing,Excellent service
+253,20,Female,163.71,18,Electronics,Excellent service
+254,37,Male,518.99,8,Sports,Excellent service
+255,41,Male,1118.64,15,Home,Not satisfied
+256,50,Male,230.01,1,Clothing,Great product
+257,41,Male,989.03,3,Electronics,Excellent service
+258,28,Male,2956.9,8,Clothing,Very bad quality
+259,25,Female,2164.98,4,Sports,Excellent service
+260,53,Male,4474.09,16,Clothing,Not satisfied
+261,55,Male,4105.47,10,Clothing,Poor delivery
+262,57,Male,1774.91,12,Electronics,Very bad quality
+263,37,Male,1371.17,14,Sports,Not satisfied
+264,52,Male,1960.49,14,Home,Poor delivery
+265,42,Female,2992.45,2,Home,Very bad quality
+266,52,Male,1413.51,5,Electronics,Worth the money
+267,42,Female,3158.33,5,Clothing,Great product
+268,46,Female,2106.12,6,Electronics,Great product
+269,35,Male,2805.03,13,Electronics,Not satisfied
+270,35,Male,2237.02,9,Electronics,Poor delivery
+271,19,Male,1542.88,15,Clothing,Great product
+272,52,Male,4747.42,14,Sports,Poor delivery
+273,33,Female,3841.67,7,Electronics,Poor delivery
+274,58,Male,786.55,2,Clothing,Not satisfied
+275,53,Male,4355.49,7,Sports,Not satisfied
+276,50,Male,2488.41,6,Electronics,Not satisfied
+277,21,Male,4483.31,17,Home,Great product
+278,50,Male,4019.29,2,Sports,Not satisfied
+279,31,Male,2183.55,3,Electronics,Great product
+280,38,Female,210.1,5,Sports,Not satisfied
+281,37,Female,1416.52,5,Sports,Excellent service
+282,25,Male,2754.01,1,Sports,Poor delivery
+283,24,Male,3204.04,8,Sports,Not satisfied
+284,20,Male,1363.65,12,Sports,Very bad quality
+285,34,Female,782.84,4,Sports,Poor delivery
+286,50,Male,4191.16,13,Electronics,Poor delivery
+287,29,Female,4923.57,15,Home,Not satisfied
+288,39,Male,2675.88,11,Clothing,Worth the money
+289,39,Male,941.23,10,Sports,Not satisfied
+290,47,Male,1434.31,3,Clothing,Poor delivery
+291,55,Male,190.11,14,Electronics,Very bad quality
+292,55,Female,4580.06,16,Sports,Poor delivery
+293,25,Female,676.98,10,Home,Very bad quality
+294,44,Male,2924.93,10,Clothing,Great product
+295,44,Male,1442.87,12,Sports,Excellent service
+296,51,Female,2815.47,9,Electronics,Poor delivery
+297,38,Female,3291.96,1,Home,Not satisfied
+298,47,Female,4165.73,5,Clothing,Great product
+299,50,Female,1111.46,8,Clothing,Excellent service
+300,45,Male,153.88,11,Sports,Not satisfied
+301,50,Female,770.74,12,Home,Worth the money
+302,22,Male,4510.09,1,Home,Not satisfied
+303,36,Female,4382.06,11,Home,Very bad quality
+304,21,Female,3027.32,5,Home,Very bad quality
+305,52,Female,3042.53,15,Electronics,Worth the money
+306,34,Female,3358.68,5,Home,Great product
+307,45,Female,959.32,12,Clothing,Excellent service
+308,47,Male,4580.62,5,Clothing,Not satisfied
+309,46,Male,2151.98,17,Electronics,Very bad quality
+310,23,Female,1977.38,17,Clothing,Great product
+311,52,Female,2642.7,12,Clothing,Worth the money
+312,58,Male,330.13,15,Home,Poor delivery
+313,54,Female,914.79,15,Clothing,Very bad quality
+314,41,Female,3716.36,6,Electronics,Worth the money
+315,46,Male,505.71,12,Home,Not satisfied
+316,48,Female,3055.45,18,Sports,Excellent service
+317,52,Female,1302.21,14,Home,Very bad quality
+318,50,Male,2007.55,2,Electronics,Very bad quality
+319,38,Male,1514.6,9,Home,Not satisfied
+320,49,Male,1842.8,5,Home,Poor delivery
+321,40,Female,3623.32,1,Electronics,Great product
+322,50,Male,1555.9,3,Home,Excellent service
+323,20,Male,2875.38,6,Electronics,Very bad quality
+324,35,Male,2432.65,5,Electronics,Excellent service
+325,42,Male,3351.99,5,Sports,Very bad quality
+326,59,Male,4690.47,1,Clothing,Excellent service
+327,48,Male,3689.6,17,Clothing,Worth the money
+328,20,Female,1153.21,19,Home,Very bad quality
+329,57,Female,252.8,14,Home,Excellent service
+330,41,Male,1385.09,12,Sports,Great product
+331,49,Male,3015.88,10,Sports,Worth the money
+332,39,Male,351.99,18,Sports,Worth the money
+333,40,Female,2532.19,11,Electronics,Great product
+334,19,Female,3024.53,2,Sports,Excellent service
+335,44,Female,1737.8,18,Sports,Not satisfied
+336,59,Female,3877.47,7,Home,Great product
+337,19,Female,622.33,15,Sports,Excellent service
+338,43,Female,468.18,11,Electronics,Great product
+339,34,Female,3668.12,18,Electronics,Great product
+340,57,Female,2527.91,12,Home,Very bad quality
+341,50,Female,3473.17,6,Sports,Excellent service
+342,26,Male,2230.65,13,Sports,Not satisfied
+343,56,Male,1307.37,16,Electronics,Very bad quality
+344,46,Male,4113.6,18,Sports,Great product
+345,59,Male,4017.14,10,Sports,Poor delivery
+346,43,Female,3504.01,8,Sports,Great product
+347,52,Female,1433.51,18,Clothing,Great product
+348,42,Male,2992.13,1,Home,Excellent service
+349,41,Female,1868.77,8,Clothing,Excellent service
+350,30,Male,548.75,6,Home,Very bad quality
+351,24,Female,4594.84,5,Electronics,Not satisfied
+352,53,Male,770.41,15,Sports,Very bad quality
+353,37,Female,4756.16,15,Home,Worth the money
+354,18,Female,2285.43,2,Clothing,Great product
+355,25,Male,1007.15,1,Sports,Poor delivery
+356,33,Female,2755.31,11,Electronics,Great product
+357,31,Male,4377.43,10,Home,Great product
+358,29,Male,3687.9,18,Home,Very bad quality
+359,40,Male,4052.15,18,Home,Poor delivery
+360,32,Male,3328.04,17,Sports,Poor delivery
+361,45,Female,3492.16,8,Clothing,Poor delivery
+362,51,Female,4261.06,15,Clothing,Very bad quality
+363,19,Female,1323.37,8,Home,Great product
+364,49,Male,2498.18,17,Electronics,Very bad quality
+365,40,Female,1183.93,12,Electronics,Excellent service
+366,39,Male,4939.57,8,Clothing,Excellent service
+367,42,Female,4725.89,14,Electronics,Very bad quality
+368,39,Female,293.19,4,Clothing,Poor delivery
+369,39,Female,3557.32,1,Home,Great product
+370,59,Male,4633.72,1,Clothing,Very bad quality
+371,23,Female,984.82,19,Clothing,Very bad quality
+372,32,Female,2882.93,16,Home,Very bad quality
+373,54,Male,4585.89,14,Electronics,Worth the money
+374,50,Female,266.34,16,Clothing,Excellent service
+375,25,Male,3517.36,5,Clothing,Poor delivery
+376,22,Female,1557.01,9,Home,Not satisfied
+377,56,Male,4629.54,2,Electronics,Poor delivery
+378,21,Male,4858.19,18,Clothing,Not satisfied
+379,23,Female,4726.91,6,Home,Worth the money
+380,49,Male,2423.65,9,Clothing,Very bad quality
+381,47,Male,4324.01,1,Sports,Worth the money
+382,52,Male,4238.29,9,Home,Worth the money
+383,57,Male,1663.59,16,Electronics,Great product
+384,33,Male,4161.69,13,Electronics,Excellent service
+385,30,Male,281.34,9,Electronics,Not satisfied
+386,59,Female,3021.72,13,Electronics,Very bad quality
+387,47,Male,1227.04,9,Clothing,Not satisfied
+388,36,Male,690.78,11,Clothing,Poor delivery
+389,34,Female,477.07,4,Electronics,Not satisfied
+390,36,Female,3511.82,2,Electronics,Poor delivery
+391,45,Female,1765.39,6,Electronics,Excellent service
+392,43,Female,3651.36,14,Clothing,Poor delivery
+393,54,Female,420.25,4,Electronics,Not satisfied
+394,43,Female,1644.92,6,Electronics,Not satisfied
+395,40,Female,2743.51,19,Sports,Poor delivery
+396,26,Male,3974.54,6,Sports,Worth the money
+397,29,Male,1661.89,2,Electronics,Excellent service
+398,18,Female,3166.87,18,Home,Great product
+399,18,Male,4441.29,13,Electronics,Very bad quality
+400,51,Male,3117.73,9,Sports,Not satisfied
+401,49,Male,1241.5,19,Home,Very bad quality
+402,42,Female,219.56,13,Home,Great product
+403,57,Female,4363.48,11,Electronics,Very bad quality
+404,18,Male,204.22,1,Sports,Great product
+405,33,Female,4386.04,7,Sports,Poor delivery
+406,56,Male,2691.79,15,Home,Worth the money
+407,22,Male,4701.43,1,Electronics,Not satisfied
+408,39,Male,4014.04,12,Clothing,Great product
+409,46,Male,4989.88,7,Clothing,Very bad quality
+410,20,Female,1818.49,15,Sports,Not satisfied
+411,29,Female,3859.22,19,Clothing,Worth the money
+412,43,Female,2069.46,1,Sports,Poor delivery
+413,33,Male,2451.39,17,Sports,Not satisfied
+414,54,Female,3174.78,17,Sports,Great product
+415,39,Male,4381.02,3,Clothing,Worth the money
+416,46,Female,4922.01,12,Sports,Very bad quality
+417,31,Male,3864.54,6,Home,Worth the money
+418,45,Male,2147.06,11,Electronics,Worth the money
+419,22,Male,2164.65,3,Electronics,Excellent service
+420,47,Female,3714.15,8,Sports,Worth the money
+421,22,Female,1270.01,14,Electronics,Worth the money
+422,29,Female,641.32,14,Clothing,Not satisfied
+423,33,Female,1837.65,10,Clothing,Very bad quality
+424,43,Male,1507.47,2,Electronics,Not satisfied
+425,43,Female,1551.91,14,Clothing,Not satisfied
+426,38,Female,1244.68,9,Electronics,Great product
+427,56,Male,306.26,3,Electronics,Not satisfied
+428,53,Male,187.58,8,Electronics,Excellent service
+429,50,Male,4939.84,16,Sports,Excellent service
+430,47,Female,2196.09,2,Electronics,Great product
+431,54,Male,1983.2,6,Sports,Poor delivery
+432,40,Male,3430.27,12,Electronics,Very bad quality
+433,27,Male,1169.44,5,Electronics,Very bad quality
+434,22,Female,4754.81,2,Electronics,Not satisfied
+435,53,Male,3953.09,16,Clothing,Not satisfied
+436,51,Female,538.11,5,Sports,Poor delivery
+437,48,Female,2146.15,15,Sports,Not satisfied
+438,27,Male,4407.68,12,Electronics,Very bad quality
+439,36,Male,4729.19,4,Electronics,Worth the money
+440,49,Female,2390.27,15,Clothing,Excellent service
+441,18,Male,3105.72,11,Clothing,Worth the money
+442,22,Male,918.47,16,Clothing,Worth the money
+443,21,Female,4956.73,6,Sports,Very bad quality
+444,33,Female,1235.19,14,Sports,Worth the money
+445,41,Male,4719.39,18,Sports,Poor delivery
+446,33,Female,3283.27,12,Electronics,Great product
+447,19,Male,3077.91,11,Sports,Not satisfied
+448,45,Male,2612.17,13,Home,Great product
+449,49,Male,1230.28,11,Home,Excellent service
+450,44,Female,964.99,16,Clothing,Not satisfied
+451,37,Male,1180.38,15,Sports,Worth the money
+452,41,Male,1013.55,15,Home,Excellent service
+453,29,Male,3919.96,4,Clothing,Not satisfied
+454,52,Female,1815.61,11,Sports,Poor delivery
+455,50,Female,383.43,19,Electronics,Poor delivery
+456,50,Female,4848.6,15,Home,Poor delivery
+457,54,Female,4430.55,4,Electronics,Poor delivery
+458,29,Female,4645.99,13,Sports,Worth the money
+459,20,Male,4975.05,19,Home,Great product
+460,18,Female,952.09,2,Sports,Not satisfied
+461,50,Female,2041.59,14,Electronics,Worth the money
+462,57,Female,3815.37,4,Home,Poor delivery
+463,27,Male,3510.5,16,Electronics,Great product
+464,46,Female,854.09,14,Sports,Excellent service
+465,30,Female,4097.58,15,Sports,Excellent service
+466,29,Male,1199.76,3,Electronics,Excellent service
+467,48,Female,1196.71,8,Home,Poor delivery
+468,19,Male,2731.17,16,Electronics,Excellent service
+469,52,Male,3005.41,10,Sports,Very bad quality
+470,40,Male,2942.42,4,Electronics,Not satisfied
+471,34,Male,548.29,18,Sports,Not satisfied
+472,43,Male,4399.56,2,Electronics,Poor delivery
+473,25,Female,1401.44,17,Home,Very bad quality
+474,46,Male,734.62,13,Home,Worth the money
+475,43,Male,4454.87,4,Electronics,Worth the money
+476,27,Female,4782.69,11,Electronics,Excellent service
+477,43,Male,4324.43,7,Home,Great product
+478,51,Female,4066.63,12,Sports,Worth the money
+479,58,Female,3310.69,10,Home,Great product
+480,24,Female,2799.2,7,Sports,Not satisfied
+481,21,Male,526.24,13,Electronics,Great product
+482,28,Male,2101.42,7,Electronics,Not satisfied
+483,46,Male,1926.17,17,Sports,Very bad quality
+484,53,Female,1372.79,10,Electronics,Very bad quality
+485,42,Male,3644.76,10,Sports,Poor delivery
+486,38,Male,2529.79,4,Clothing,Poor delivery
+487,53,Male,497.13,4,Home,Excellent service
+488,27,Female,1178.9,7,Clothing,Worth the money
+489,54,Female,3447.97,1,Sports,Excellent service
+490,26,Male,473.04,12,Home,Not satisfied
+491,41,Male,4270.91,13,Sports,Excellent service
+492,52,Male,2526.22,10,Home,Great product
+493,52,Male,2454.87,15,Home,Not satisfied
+494,53,Female,3002.8,13,Home,Poor delivery
+495,35,Female,4140.94,9,Home,Very bad quality
+496,56,Female,1804.27,9,Sports,Poor delivery
+497,49,Female,3422.28,15,Home,Worth the money
+498,41,Male,2872.09,10,Home,Not satisfied
+499,40,Male,1408.44,10,Clothing,Not satisfied
+500,49,Male,4405.29,8,Electronics,Great product
